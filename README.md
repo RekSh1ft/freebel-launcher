@@ -1,14 +1,13 @@
 # FREEBEL Launcher
 
-A minimalist Linux launcher for **Minecraft Bedrock Edition** (Release & Preview) powered by **WineGDK**, **umu-launcher**, and **Xodus**.
+A Cracked launcher for **Minecraft Bedrock Edition** (Release & Preview) on Linux powered by **WineGDK**, **umu-launcher**, and **Xodus**.
 
 ## Features
 
 - **Automatic Download & Updates:** Downloads Minecraft Bedrock / Preview into `~/.local/share/freebel-launcher/minecraft` and syncs `Content`.
-- **Microsoft Account & Free Trial Support:** Sign in with Microsoft Store / Xbox Live, with automatic Free Trial fallback.
 - **Mod, Addon & World Importer:** Click **Import** in the top-left corner to drag & drop `.mcpack`, `.mcaddon`, `.mcworld`, `.mctemplate`, or `.zip` files directly into `com.mojang`, or open your `Content`, `Installation`, and `Data` folders in your file manager.
 - **GPU & Performance Settings:** Choose your graphics card, toggle **Legacy Renderer (OpenGL)** for GPUs without Vulkan 1.3, enable **Fast Graphics**, or toggle **MangoHud**.
-- **CBL Script Auto-Updater & Discord Rich Presence.**
+- **Free Cracked Minecraft. Auto updating crack script**
 
 ---
 
