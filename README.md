@@ -1,4 +1,4 @@
-<img width="768" height="512" alt="freebel-launcher" src="https://github.com/user-attachments/assets/74376c84-f7eb-4e4c-b18c-d7e54746207a" />
+<img width="600" height="400" alt="freebel-launcher" src="https://github.com/user-attachments/assets/74376c84-f7eb-4e4c-b18c-d7e54746207a" />
 
 # FREEBEL Launcher
 
