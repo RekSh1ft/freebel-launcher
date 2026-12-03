@@ -74,7 +74,7 @@ Inside `freebel-linux/`:
 Minecraft for Windows only exists for x86-64, so on ARM the game and Wine run through an x86-64 emulator.
 I am not currently planning for a ARM version of this launcher.
 
----
+
 ## Credits
 
 - **[Wyze3306/BedrockOnLinux](https://github.com/Wyze3306/BedrockOnLinux)** — WineGDK (`GDK-Proton-xuser`) and Linux Bedrock compatibility layer (MIT License).
