@@ -5,7 +5,14 @@
 _World's first **cracked** Bedrock launcher for **Linux**_
 
 A cracked launcher for **Minecraft Bedrock Edition** (Release & Preview) on **Linux** powered by **WineGDK**, **umu-launcher**, and **Xodus**.
+---
 
+## Important Information
+
+I have transferred this repo to [The LinuxBridge Project](https://github.com/LinuxBridge/freebel-launcher). Check it out!
+I might not update this repo.
+
+---
 ## Features
 
 - **Automatic Download & Updates:** Downloads Minecraft Bedrock / Preview into `~/.local/share/freebel-launcher/minecraft` and syncs `Content`.
