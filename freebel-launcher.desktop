@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=FREEBEL Launcher
+Comment=Minecraft Bedrock Edition on Linux via WineGDK
+Exec=freebel-launcher
+Icon=freebel-launcher
+Terminal=false
+Categories=Game;
+StartupNotify=true

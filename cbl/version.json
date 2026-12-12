@@ -1,0 +1,5 @@
+{
+  "version": "1.2.2",
+  "zip_url": "/api/cbl/cbl.zip",
+  "changelog": "Enabled DXVK/VKD3D shader caches, options.txt frame pacing, and removed obsolete Wine 10 sync flags."
+}

@@ -1,0 +1,338 @@
+kit@jamjam-pc:~/Desktop/frebeel-linux1.2/freebel-linux$ grep -rnE '^(<<<<<<<|=======|>>>>>>>)' /home/kit/Desktop/frebeel-linux1.2
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/config.py:9:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/config.py:11:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/config.py:13:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/config.py:46:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/config.py:52:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/config.py:53:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/config.py:133:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/config.py:136:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/config.py:137:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/config.py:142:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/config.py:145:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/config.py:151:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/games.py:131:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/games.py:132:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/games.py:134:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:13:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:15:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:17:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:59:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:61:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:63:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:68:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:69:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:75:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:89:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:90:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:114:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:287:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:291:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:303:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:354:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:355:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:398:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:412:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:414:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:416:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:428:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:429:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:438:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:465:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:467:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:469:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:483:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:484:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:492:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:510:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:515:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:521:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:536:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:538:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:542:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:608:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:611:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:614:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:621:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:629:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:671:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:680:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:687:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:754:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:830:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:832:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:834:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:892:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:894:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:896:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:901:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:902:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:905:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:910:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:911:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:914:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:931:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:934:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:939:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:1153:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:1154:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:1163:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:1317:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:1319:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:1331:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:1373:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:1374:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:1396:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:1408:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:1409:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/webui.py:1411:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/launch.py:14:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/launch.py:16:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/launch.py:18:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/launch.py:550:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/launch.py:551:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/launch.py:553:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/launch.py:638:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/launch.py:639:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/launch.py:641:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/cli.py:6:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/cli.py:8:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/cli.py:10:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/cli.py:38:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/cli.py:39:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/cli.py:43:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/cli.py:71:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/cli.py:72:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/cli.py:81:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/gamesetup.py:39:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/gamesetup.py:40:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/gamesetup.py:42:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/gamesetup.py:58:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/gamesetup.py:63:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/gamesetup.py:78:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/util.py:33:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/util.py:34:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/freebel/util.py:36:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/config.py:9:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/config.py:11:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/config.py:13:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/config.py:46:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/config.py:52:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/config.py:53:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/config.py:133:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/config.py:136:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/config.py:137:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/config.py:142:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/config.py:145:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/config.py:151:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/games.py:131:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/games.py:132:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/games.py:134:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:13:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:15:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:17:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:59:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:61:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:63:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:68:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:69:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:75:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:89:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:90:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:114:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:287:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:291:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:303:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:354:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:355:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:398:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:412:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:414:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:416:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:428:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:429:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:438:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:465:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:467:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:469:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:483:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:484:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:492:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:510:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:515:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:521:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:536:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:538:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:542:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:608:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:611:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:614:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:621:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:629:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:671:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:680:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:687:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:754:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:830:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:832:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:834:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:892:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:894:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:896:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:901:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:902:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:905:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:910:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:911:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:914:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:931:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:934:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:939:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:1153:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:1154:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:1163:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:1317:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:1319:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:1331:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:1373:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:1374:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:1396:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:1408:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:1409:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/webui.py:1411:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/launch.py:14:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/launch.py:16:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/launch.py:18:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/launch.py:550:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/launch.py:551:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/launch.py:553:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/launch.py:638:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/launch.py:639:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/launch.py:641:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/cli.py:6:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/cli.py:8:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/cli.py:10:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/cli.py:38:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/cli.py:39:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/cli.py:43:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/cli.py:71:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/cli.py:72:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/cli.py:81:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/gamesetup.py:39:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/gamesetup.py:40:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/gamesetup.py:42:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/gamesetup.py:58:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/gamesetup.py:63:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/gamesetup.py:78:>>>>>>> 16cfeb9 (version 1.2.0)
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/util.py:33:<<<<<<< HEAD
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/util.py:34:=======
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/lib/freebel-launcher/freebel/util.py:36:>>>>>>> 16cfeb9 (version 1.2.0)
+grep: /home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/libtcl9.0.so: binary file matches
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/NEWS2x.txt:2:=======================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/NEWS2x.txt:63:======================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/NEWS2x.txt:147:=======================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/NEWS2x.txt:274:=======================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/NEWS2x.txt:367:=======================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/NEWS2x.txt:427:=============================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/NEWS2x.txt:530:===================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/NEWS2x.txt:633:===================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/HISTORY.txt:2:============
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/HISTORY.txt:9:=============================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/HISTORY.txt:40:==============================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/HISTORY.txt:296:======================================================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/extend.txt:2:=========================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/ChangeLog:6:==================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/ChangeLog:573:========================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/ChangeLog:1137:======================================================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/ChangeLog:1139:======================================================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/ChangeLog:1194:======================================================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/ChangeLog:1196:======================================================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/ChangeLog:1330:======================================================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/ChangeLog:1332:======================================================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/News3.txt:4:=========================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/News3.txt:55:=========================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/News3.txt:74:=========================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/News3.txt:120:=========================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/News3.txt:210:======================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/News3.txt:290:======================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/News3.txt:565:======================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/News3.txt:943:======================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/News3.txt:1194:=========================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/News3.txt:1291:=========================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/News3.txt:1309:=========================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/News3.txt:1352:=========================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/News3.txt:1369:=========================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/README.txt:19:=============
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/README.txt:117:==========
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/README.txt:242:============
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/TODO.txt:2:============================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/TODO.txt:68:======================================================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/TODO.txt:94:======================================================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/TODO.txt:108:======================================================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/idlelib/TODO.txt:122:======================================================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:193:===============================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:236:===============================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:295:=============================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:322:=========================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:363:==========================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:418:=====================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:559:===================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:611:========================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:668:====================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:734:=========
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:1374:=================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:1539:==========================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:1576:====================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:1646:==================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:1663:=====================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:1683:===================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:1727:===================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:1942:====================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:2051:=====================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:2649:====================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:2810:=================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:2899:==========
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:3017:====================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:3684:======================================================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:3894:=================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:4473:======================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:4494:==================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:4765:==========
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:5019:==================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:5308:===============
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:5738:========
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:5754:=============
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:5774:===============================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:5964:=================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:6158:================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:6210:===================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:6288:=================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:6341:===============
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:6387:=================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:6404:=================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:7258:===================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:7568:============================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:7900:==========================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:8155:========================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:8193:=======================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:8331:==========================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:8342:=========================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:8497:=======================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:8645:===============================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:8691:==========================================================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:8723:======================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:8764:=====================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:9578:================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:9794:===============
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:9875:================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:9929:=============
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:9938:================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:10011:==============
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:10030:========
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:10038:================
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:10123:=========
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:10213:=========
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:10243:========
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:10286:==============
+/home/kit/Desktop/frebeel-linux1.2/freebel-linux/dist/FREEBEL_Launcher.AppDir/usr/python/lib/python3.12/pydoc_data/topics.py:10524:=======
+/home/kit/Des

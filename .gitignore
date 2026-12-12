@@ -1,0 +1,20 @@
+# Build / packaging outputs (exceeds GitHub 100 MB limit)
+dist/
+build/
+*.AppImage
+*.AppDir/
+FREEBEL_Launcher.AppDir/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Node / OS / editor artifacts
+node_modules/
+.DS_Store
+*.log
+*.bak
