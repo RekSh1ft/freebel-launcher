@@ -6,7 +6,6 @@ _World's first **cracked** Bedrock launcher for **Linux**_
 
 A cracked launcher for **Minecraft Bedrock Edition** (Release & Preview) on **Linux** powered by **WineGDK**, **umu-launcher**, and **Xodus**.
 
----
 
 ## Important Information
 
